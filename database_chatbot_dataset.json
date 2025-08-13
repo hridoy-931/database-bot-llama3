@@ -1,0 +1,330 @@
+[
+    {
+        "instruction": "What is a database?",
+        "response": "A database is an organized collection of data that can be easily accessed, managed, and updated."
+    },
+    {
+        "instruction": "What is SQL?",
+        "response": "SQL (Structured Query Language) is a programming language used to manage and manipulate relational databases."
+    },
+    {
+        "instruction": "What is a primary key?",
+        "response": "A primary key is a unique identifier for a record in a table, ensuring no two rows have the same value in that column."
+    },
+    {
+        "instruction": "What is a foreign key?",
+        "response": "A foreign key is a column that creates a relationship between two tables by referencing the primary key of another table."
+    },
+    {
+        "instruction": "What is normalization?",
+        "response": "Normalization is the process of organizing data to reduce redundancy and improve data integrity."
+    },
+    {
+        "instruction": "What is denormalization?",
+        "response": "Denormalization is the process of combining tables or adding redundant data to improve query performance."
+    },
+    {
+        "instruction": "What are joins in SQL?",
+        "response": "Joins are used to combine rows from two or more tables based on a related column between them."
+    },
+    {
+        "instruction": "What is the difference between INNER JOIN and OUTER JOIN?",
+        "response": "INNER JOIN returns rows with matching values in both tables, while OUTER JOIN returns all rows from one table and matching rows from the other, filling with NULL if no match."
+    },
+    {
+        "instruction": "What is a unique key?",
+        "response": "A unique key is a column or combination of columns that ensures all values are distinct in the table."
+    },
+    {
+        "instruction": "What is an index?",
+        "response": "An index is a database object that improves the speed of data retrieval operations on a table."
+    },
+    {
+        "instruction": "What is a view?",
+        "response": "A view is a virtual table that displays data from one or more tables without storing it physically."
+    },
+    {
+        "instruction": "What is a stored procedure?",
+        "response": "A stored procedure is a set of SQL statements stored in the database that can be executed as a program."
+    },
+    {
+        "instruction": "What is a trigger?",
+        "response": "A trigger is a set of actions that automatically executes in response to certain events on a table or view."
+    },
+    {
+        "instruction": "What is a transaction?",
+        "response": "A transaction is a sequence of operations performed as a single logical unit of work, ensuring data consistency."
+    },
+    {
+        "instruction": "What is ACID property?",
+        "response": "ACID stands for Atomicity, Consistency, Isolation, Durability, which are properties ensuring reliable database transactions."
+    },
+    {
+        "instruction": "What is a schema?",
+        "response": "A schema is the structure that defines how data is organized in a database, including tables, columns, and relationships."
+    },
+    {
+        "instruction": "What is a table?",
+        "response": "A table is a collection of rows and columns used to store structured data in a database."
+    },
+    {
+        "instruction": "What is a record/row?",
+        "response": "A record or row represents a single entry in a table containing data for each column."
+    },
+    {
+        "instruction": "What is a column/field?",
+        "response": "A column or field represents a single attribute or data type in a table."
+    },
+    {
+        "instruction": "What is data integrity?",
+        "response": "Data integrity ensures accuracy, consistency, and reliability of data in the database."
+    },
+    {
+        "instruction": "What is a relational database?",
+        "response": "A relational database stores data in tables and establishes relationships between them using keys."
+    },
+    {
+        "instruction": "What is a NoSQL database?",
+        "response": "A NoSQL database stores data in non-relational formats like key-value, document, or graph structures, often for scalability."
+    },
+    {
+        "instruction": "What is the difference between SQL and NoSQL?",
+        "response": "SQL databases are relational and structured, while NoSQL databases are non-relational and can handle unstructured data."
+    },
+    {
+        "instruction": "What is a query?",
+        "response": "A query is a request to retrieve or manipulate data from a database."
+    },
+    {
+        "instruction": "What is a subquery?",
+        "response": "A subquery is a query nested inside another query to provide intermediate results."
+    },
+    {
+        "instruction": "What is aggregation in SQL?",
+        "response": "Aggregation refers to operations that summarize data, like COUNT, SUM, AVG, MAX, and MIN."
+    },
+    {
+        "instruction": "What is GROUP BY in SQL?",
+        "response": "GROUP BY groups rows sharing a common value so aggregate functions can be applied on each group."
+    },
+    {
+        "instruction": "What is ORDER BY in SQL?",
+        "response": "ORDER BY sorts the query results based on one or more columns in ascending or descending order."
+    },
+    {
+        "instruction": "What is the difference between DELETE and TRUNCATE?",
+        "response": "DELETE removes specific rows and can be rolled back; TRUNCATE removes all rows and cannot be rolled back."
+    },
+    {
+        "instruction": "What is the difference between CHAR and VARCHAR?",
+        "response": "CHAR has a fixed length, while VARCHAR has a variable length, storing only the actual characters used."
+    },
+    {
+        "instruction": "What is a constraint in SQL?",
+        "response": "A constraint enforces rules on data in a table, like PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, and NOT NULL."
+    },
+    {
+        "instruction": "What is a default value in SQL?",
+        "response": "A default value is a value automatically assigned to a column if no value is provided during insertion."
+    },
+    {
+        "instruction": "What is a composite key?",
+        "response": "A composite key is a combination of two or more columns used together to uniquely identify a record."
+    },
+    {
+        "instruction": "What is a candidate key?",
+        "response": "A candidate key is a column or set of columns that can uniquely identify any record in the table."
+    },
+    {
+        "instruction": "What is a surrogate key?",
+        "response": "A surrogate key is an artificial unique identifier for a record, usually an auto-incremented number."
+    },
+    {
+        "instruction": "What is a self-join?",
+        "response": "A self-join is a join of a table with itself to compare rows within the same table."
+    },
+    {
+        "instruction": "What is a cross join?",
+        "response": "A cross join returns the Cartesian product of two tables, combining all rows from both tables."
+    },
+    {
+        "instruction": "What is a union in SQL?",
+        "response": "UNION combines the result sets of two queries into a single result set, removing duplicates."
+    },
+    {
+        "instruction": "What is an intersection in SQL?",
+        "response": "INTERSECT returns only the rows that appear in both query results."
+    },
+    {
+        "instruction": "What is the difference between clustered and non-clustered index?",
+        "response": "A clustered index determines the physical order of data in a table; a non-clustered index is a separate structure pointing to data."
+    },
+    {
+        "instruction": "What is referential integrity?",
+        "response": "Referential integrity ensures that foreign key values always refer to existing primary key values in another table."
+    },
+    {
+        "instruction": "What is a deadlock?",
+        "response": "A deadlock occurs when two or more transactions are waiting indefinitely for each other to release locks."
+    },
+    {
+        "instruction": "What is a rollback?",
+        "response": "Rollback undoes all changes made by a transaction that has not been committed."
+    },
+    {
+        "instruction": "What is a commit?",
+        "response": "Commit makes all changes in a transaction permanent in the database."
+    },
+    {
+        "instruction": "What is a cursor in SQL?",
+        "response": "A cursor is a database object used to retrieve, traverse, and manipulate query results row by row."
+    },
+    {
+        "instruction": "What is a temporary table?",
+        "response": "A temporary table stores intermediate results temporarily during a session and is automatically dropped afterward."
+    },
+    {
+        "instruction": "What is a materialized view?",
+        "response": "A materialized view stores the result of a query physically for faster access, unlike a normal view."
+    },
+    {
+        "instruction": "What is database replication?",
+        "response": "Replication copies data from one database to another to improve availability and reliability."
+    },
+    {
+        "instruction": "What is database sharding?",
+        "response": "Sharding splits a database into smaller, faster, and more manageable pieces called shards."
+    },
+    {
+        "instruction": "What is OLTP?",
+        "response": "OLTP (Online Transaction Processing) systems handle many short online transactions, focusing on speed and consistency."
+    },
+    {
+        "instruction": "What is OLAP?",
+        "response": "OLAP (Online Analytical Processing) systems analyze large volumes of historical data for decision-making and reporting."
+    },
+    {
+        "instruction": "What is a data warehouse?",
+        "response": "A data warehouse stores and manages large volumes of historical and structured data for analysis."
+    },
+    {
+        "instruction": "What is ETL?",
+        "response": "ETL (Extract, Transform, Load) is the process of extracting data from sources, transforming it, and loading it into a target database."
+    },
+    {
+        "instruction": "What is a partition in a database?",
+        "response": "Partitioning splits a table into smaller, manageable pieces, improving performance and maintenance."
+    },
+    {
+        "instruction": "What is indexing in SQL?",
+        "response": "Indexing creates a data structure to improve the speed of data retrieval queries."
+    },
+    {
+        "instruction": "What is data redundancy?",
+        "response": "Data redundancy occurs when the same data is stored unnecessarily in multiple places, leading to inconsistency."
+    },
+    {
+        "instruction": "What is data consistency?",
+        "response": "Data consistency ensures that the data in the database remains accurate and reliable after any transaction."
+    },
+    {
+        "instruction": "What is a database backup?",
+        "response": "A database backup is a copy of data stored safely to prevent loss in case of failures."
+    },
+    {
+        "instruction": "What is database restoration?",
+        "response": "Restoration is the process of recovering a database from a backup to a previous state."
+    },
+    {
+        "instruction": "What is SQL injection?",
+        "response": "SQL injection is a security vulnerability where attackers insert malicious SQL to manipulate or access data."
+    },
+    {
+        "instruction": "What is a transaction log?",
+        "response": "A transaction log records all changes made to a database to ensure recovery in case of failure."
+    },
+    {
+        "instruction": "What is an auto-increment field?",
+        "response": "An auto-increment field automatically generates a unique numeric value for each new record."
+    },
+    {
+        "instruction": "What is a database engine?",
+        "response": "A database engine is the underlying software that manages data storage, retrieval, and processing."
+    },
+    {
+        "instruction": "What is a database connection?",
+        "response": "A database connection is a session between an application and a database for executing queries."
+    },
+    {
+        "instruction": "What is a join condition?",
+        "response": "A join condition specifies how tables are related, usually using keys, to combine their rows correctly."
+    },
+    {
+        "instruction": "What is relational algebra?",
+        "response": "Relational algebra is a set of operations on relations (tables) to query and manipulate data."
+    },
+    {
+        "instruction": "What is a recursive query?",
+        "response": "A recursive query retrieves hierarchical or nested data by repeatedly executing a query on its own results."
+    },
+    {
+        "instruction": "What is a data type in SQL?",
+        "response": "A data type defines the kind of data a column can hold, such as INT, VARCHAR, DATE, or BOOLEAN."
+    },
+    {
+        "instruction": "What is a one-to-one relationship?",
+        "response": "A one-to-one relationship links one record in a table to exactly one record in another table."
+    },
+    {
+        "instruction": "What is a one-to-many relationship?",
+        "response": "A one-to-many relationship links one record in a table to multiple records in another table."
+    },
+    {
+        "instruction": "What is a many-to-many relationship?",
+        "response": "A many-to-many relationship allows multiple records in one table to relate to multiple records in another table, often using a junction table."
+    },
+    {
+        "instruction": "What is 1NF?",
+        "response": "1NF (First Normal Form) ensures each column has atomic values and each row is unique."
+    },
+    {
+        "instruction": "What is 2NF?",
+        "response": "2NF (Second Normal Form) ensures data is in 1NF and all non-key columns are fully dependent on the primary key."
+    },
+    {
+        "instruction": "What is 3NF?",
+        "response": "3NF (Third Normal Form) ensures data is in 2NF and all columns are dependent only on the primary key, eliminating transitive dependency."
+    },
+    {
+        "instruction": "What is BCNF?",
+        "response": "BCNF (Boyce-Codd Normal Form) is a stricter version of 3NF ensuring every determinant is a candidate key."
+    },
+    {
+        "instruction": "What is database caching?",
+        "response": "Database caching stores frequently accessed data in memory to reduce query time and improve performance."
+    },
+    {
+        "instruction": "What is a sequence in SQL?",
+        "response": "A sequence is a database object that generates a sequential series of unique numbers, often used for primary keys."
+    },
+    {
+        "instruction": "What is concurrency control?",
+        "response": "Concurrency control manages simultaneous database operations to ensure consistency and isolation of transactions."
+    },
+    {
+        "instruction": "What is isolation level in SQL?",
+        "response": "Isolation level defines how and when the changes made by one transaction are visible to other transactions."
+    },
+    {
+        "instruction": "What is a savepoint?",
+        "response": "A savepoint allows partial rollback within a transaction without affecting the entire transaction."
+    },
+    {
+        "instruction": "What is rollback segment?",
+        "response": "A rollback segment stores old values of data for undoing transactions during rollbacks."
+    },
+    {
+        "instruction": "What is deadlock prevention?",
+        "response": "Deadlock prevention uses strategies to avoid circular waits and ensure transactions do not block each other indefinitely."
+    }
+]
